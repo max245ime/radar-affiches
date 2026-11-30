@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:13+01:00",
+ "updated": "2026-11-30T20:10+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -116,32 +116,8 @@
      "url": "https://www.ugc.fr/film_il_faut_sauver_noel_16870.html"
     }
    ],
-   "films_total": 73,
+   "films_total": 75,
    "detections": [
-    {
-     "film_id": "17600",
-     "title": "BILLIE, À LA CROISÉE DES MONDES",
-     "url": "https://www.ugc.fr/film_billie_a_la_croisee_des_mondes_17600.html",
-     "poster": "https://www.ugc.fr/dynamique/films/00/17600/fr/poster/large/e1e26762a29dabe9fec6d1bf189bb4fa_22.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 20,
-     "last": "2026-12-01 20:15",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
-    },
-    {
-     "film_id": "17929",
-     "title": "CAMEMBERT",
-     "url": "https://www.ugc.fr/film_camembert_17929.html",
-     "poster": "https://www.ugc.fr/dynamique/films/29/17929/fr/poster/large/de019123ff2a620ecfc2c45bc743ab01_17.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 22,
-     "last": "2026-12-01 20:45",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
-    },
     {
      "film_id": "18230",
      "title": "CLUB KID",
@@ -151,18 +127,6 @@
      "reason": "Absent de la programmation de la semaine suivante.",
      "sessions_prev": 6,
      "last": "2026-12-01 18:00",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
-    },
-    {
-     "film_id": "17601",
-     "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
-     "url": "https://www.ugc.fr/film_hunger_games_lever_de_soleil_sur_la_moisson_17601.html",
-     "poster": "https://www.ugc.fr/dynamique/films/01/17601/fr/poster/large/f124e39fa139536fceb9005cab53fc04_26.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 22,
-     "last": "2026-12-01 19:50",
      "leaves": "2026-12-02",
      "detected": "2026-11-25T03:26+01:00"
     },
@@ -201,18 +165,6 @@
      "last": "2026-11-24 20:40",
      "leaves": "2026-11-25",
      "detected": "2026-11-23T19:06+01:00"
-    },
-    {
-     "film_id": "17502",
-     "title": "MON BEAU-PERE, MA BELLE-FILLE ET MOI",
-     "url": "https://www.ugc.fr/film_mon_beau_pere_ma_belle_fille_et_moi_17502.html",
-     "poster": "https://www.ugc.fr/dynamique/films/02/17502/fr/poster/large/e7b2d3047feb71205387d7e2b34d02a2_15.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 22,
-     "last": "2026-12-01 20:30",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
     },
     {
      "film_id": "18361",
@@ -359,7 +311,7 @@
      "detected": "2026-11-23T19:06+01:00"
     }
    ],
-   "last_ok": "2026-11-30T01:13+01:00"
+   "last_ok": "2026-11-30T20:10+01:00"
   }
  ]
 }
