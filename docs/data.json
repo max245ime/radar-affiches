@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:12+01:00",
+ "updated": "2026-12-08T08:06+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -19,10 +19,10 @@
     "day": "mardi",
     "start": "14:00",
     "end": "16:00",
-    "is_today": false
+    "is_today": true
    },
    "week_start": "2026-12-02",
-   "next_week_published": false,
+   "next_week_published": true,
    "films_now": [
     {
      "film_id": "17495",
@@ -102,7 +102,7 @@
      "url": "https://www.ugc.fr/film_myrtille_et_la_lettre_au_pere_noel_14222.html"
     }
    ],
-   "films_total": 75,
+   "films_total": 79,
    "detections": [
     {
      "film_id": "18230",
@@ -189,6 +189,30 @@
      "detected": "2026-11-25T03:26+01:00"
     },
     {
+     "film_id": "1828",
+     "title": "LES NUITS FAUVES",
+     "url": "https://www.ugc.fr/film_les_nuits_fauves_1828.html",
+     "poster": "https://www.ugc.fr/dynamique/films/28/1828/fr/poster/large/6a40e84e71856f21a70de6d97bb82da5_4.jpg",
+     "status": "⚪",
+     "reason": "Séance unique la semaine passée : événement probable.",
+     "sessions_prev": 1,
+     "last": "2026-12-03 20:15",
+     "leaves": "2026-12-09",
+     "detected": "2026-12-08T08:06+01:00"
+    },
+    {
+     "film_id": "14222",
+     "title": "MYRTILLE ET LA LETTRE AU PERE NOEL",
+     "url": "https://www.ugc.fr/film_myrtille_et_la_lettre_au_pere_noel_14222.html",
+     "poster": "https://www.ugc.fr/dynamique/films/22/14222/fr/poster/large/3509879_4.jpg",
+     "status": "⚪",
+     "reason": "Séance unique la semaine passée : événement probable.",
+     "sessions_prev": 1,
+     "last": "2026-12-06 11:00",
+     "leaves": "2026-12-09",
+     "detected": "2026-12-08T08:06+01:00"
+    },
+    {
      "film_id": "18604",
      "title": "MYSTERIOUS SKIN",
      "url": "https://www.ugc.fr/film_mysterious_skin_18604.html",
@@ -211,9 +235,21 @@
      "last": "2026-11-29 17:30",
      "leaves": "2026-12-02",
      "detected": "2026-11-25T03:26+01:00"
+    },
+    {
+     "film_id": "10865",
+     "title": "TOUT EN HAUT DU MONDE",
+     "url": "https://www.ugc.fr/film_tout_en_haut_du_monde_10865.html",
+     "poster": "https://www.ugc.fr/dynamique/films/65/10865/fr/poster/large/414149_11.jpg",
+     "status": "⚪",
+     "reason": "Séance unique la semaine passée : événement probable.",
+     "sessions_prev": 1,
+     "last": "2026-12-04 20:00",
+     "leaves": "2026-12-09",
+     "detected": "2026-12-08T08:06+01:00"
     }
    ],
-   "last_ok": "2026-12-07T01:12+01:00"
+   "last_ok": "2026-12-08T08:06+01:00"
   }
  ]
 }
