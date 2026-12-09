@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:21+01:00",
+ "updated": "2026-12-09T21:56+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -15,13 +15,13 @@
    ],
    "pickup_text": "mardi 14h–16h",
    "next_pickup": {
-    "date": "2026-12-08",
+    "date": "2026-12-15",
     "day": "mardi",
     "start": "14:00",
     "end": "16:00",
-    "is_today": true
+    "is_today": false
    },
-   "week_start": "2026-12-02",
+   "week_start": "2026-12-09",
    "next_week_published": true,
    "films_now": [
     {
@@ -32,161 +32,242 @@
      "url": "https://www.ugc.fr/film_asterix_le_royaume_de_nubie_17495.html"
     },
     {
+     "film_id": "18560",
+     "title": "CHANGER L'EAU DES FLEURS",
+     "sessions": 22,
+     "poster": "https://www.ugc.fr/dynamique/films/60/18560/fr/poster/large/0332a2d334cbea8daf1ef07ddbe68a6f_11.jpg",
+     "url": "https://www.ugc.fr/film_changer_l_eau_des_fleurs_18560.html"
+    },
+    {
      "film_id": "17600",
      "title": "BILLIE, À LA CROISÉE DES MONDES",
-     "sessions": 22,
+     "sessions": 20,
      "poster": "https://www.ugc.fr/dynamique/films/00/17600/fr/poster/large/e1e26762a29dabe9fec6d1bf189bb4fa_24.jpg",
      "url": "https://www.ugc.fr/film_billie_a_la_croisee_des_mondes_17600.html"
     },
     {
      "film_id": "18365",
      "title": "PAPER TIGER",
-     "sessions": 22,
+     "sessions": 20,
      "poster": "https://www.ugc.fr/dynamique/films/65/18365/fr/poster/large/1b6dc1a4bbc7a3ae72b48a29cff63b90_11.jpg",
      "url": "https://www.ugc.fr/film_paper_tiger_18365.html"
     },
     {
      "film_id": "17601",
      "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
-     "sessions": 21,
+     "sessions": 11,
      "poster": "https://www.ugc.fr/dynamique/films/01/17601/fr/poster/large/f124e39fa139536fceb9005cab53fc04_26.jpg",
      "url": "https://www.ugc.fr/film_hunger_games_lever_de_soleil_sur_la_moisson_17601.html"
     },
     {
-     "film_id": "17502",
-     "title": "MON BEAU-PERE, MA BELLE-FILLE ET MOI",
-     "sessions": 14,
-     "poster": "https://www.ugc.fr/dynamique/films/02/17502/fr/poster/large/e7b2d3047feb71205387d7e2b34d02a2_16.jpg",
-     "url": "https://www.ugc.fr/film_mon_beau_pere_ma_belle_fille_et_moi_17502.html"
+     "film_id": "18143",
+     "title": "UN BON PETIT SOLDAT",
+     "sessions": 8,
+     "poster": "https://www.ugc.fr/dynamique/films/43/18143/fr/poster/large/e848a27240bab4b74850de107f5fd010_12.jpg",
+     "url": "https://www.ugc.fr/film_un_bon_petit_soldat_18143.html"
     },
     {
      "film_id": "18381",
      "title": "JUPITER",
-     "sessions": 14,
+     "sessions": 7,
      "poster": "https://www.ugc.fr/dynamique/films/81/18381/fr/poster/large/2fabb861ff01b7c43b24c0cdafb0931a_10.jpg",
      "url": "https://www.ugc.fr/film_jupiter_18381.html"
     },
     {
      "film_id": "17929",
      "title": "CAMEMBERT",
-     "sessions": 9,
+     "sessions": 6,
      "poster": "https://www.ugc.fr/dynamique/films/29/17929/fr/poster/large/de019123ff2a620ecfc2c45bc743ab01_17.jpg",
      "url": "https://www.ugc.fr/film_camembert_17929.html"
     },
     {
-     "film_id": "1828",
-     "title": "LES NUITS FAUVES",
-     "sessions": 1,
-     "poster": "https://www.ugc.fr/dynamique/films/28/1828/fr/poster/large/6a40e84e71856f21a70de6d97bb82da5_4.jpg",
-     "url": "https://www.ugc.fr/film_les_nuits_fauves_1828.html"
+     "film_id": "17502",
+     "title": "MON BEAU-PERE, MA BELLE-FILLE ET MOI",
+     "sessions": 4,
+     "poster": "https://www.ugc.fr/dynamique/films/02/17502/fr/poster/large/e7b2d3047feb71205387d7e2b34d02a2_16.jpg",
+     "url": "https://www.ugc.fr/film_mon_beau_pere_ma_belle_fille_et_moi_17502.html"
     },
     {
-     "film_id": "10865",
-     "title": "TOUT EN HAUT DU MONDE",
+     "film_id": "6586",
+     "title": "CASINO ROYALE",
      "sessions": 1,
-     "poster": "https://www.ugc.fr/dynamique/films/65/10865/fr/poster/large/414149_11.jpg",
-     "url": "https://www.ugc.fr/film_tout_en_haut_du_monde_10865.html"
+     "poster": "https://www.ugc.fr/dynamique/films/86/6586/fr/poster/large/21653a8be4a3eac32ec40cd03bab99b8_138.jpg",
+     "url": "https://www.ugc.fr/film_casino_royale_6586.html"
     },
     {
-     "film_id": "18560",
-     "title": "CHANGER L'EAU DES FLEURS",
+     "film_id": "4591",
+     "title": "METROPOLIS",
      "sessions": 1,
-     "poster": "https://www.ugc.fr/dynamique/films/60/18560/fr/poster/large/0332a2d334cbea8daf1ef07ddbe68a6f_11.jpg",
-     "url": "https://www.ugc.fr/film_changer_l_eau_des_fleurs_18560.html"
+     "poster": "https://www.ugc.fr/dynamique/films/91/4591/fr/poster/large/72c61c79514ba283ac913d92d5f80d58_4326.jpg",
+     "url": "https://www.ugc.fr/film_metropolis_4591.html"
     },
     {
-     "film_id": "14222",
-     "title": "MYRTILLE ET LA LETTRE AU PERE NOEL",
+     "film_id": "11373",
+     "title": "LA LA LAND",
      "sessions": 1,
-     "poster": "https://www.ugc.fr/dynamique/films/22/14222/fr/poster/large/3509879_4.jpg",
-     "url": "https://www.ugc.fr/film_myrtille_et_la_lettre_au_pere_noel_14222.html"
+     "poster": "https://www.ugc.fr/dynamique/films/73/11373/fr/poster/large/169386_1357.jpg",
+     "url": "https://www.ugc.fr/film_la_la_land_11373.html"
+    },
+    {
+     "film_id": "18711",
+     "title": "A LA POURSUITE DE L AFFREUNARD",
+     "sessions": 1,
+     "poster": "https://www.ugc.fr/dynamique/films/11/18711/fr/poster/large/354bc7d7ff4fe73b99cf45ba32ac48a7_0.jpg",
+     "url": "https://www.ugc.fr/film_a_la_poursuite_de_l_affreunard_18711.html"
+    },
+    {
+     "film_id": "17507",
+     "title": "DUNE : TROISIÈME PARTIE",
+     "sessions": 1,
+     "poster": "https://www.ugc.fr/dynamique/films/07/17507/fr/poster/large/2129fe829e43bdd836a3219ee3636b3c_27.jpg",
+     "url": "https://www.ugc.fr/film_dune_troisieme_partie_17507.html"
     }
    ],
    "films_total": 79,
    "detections": [
     {
-     "film_id": "18230",
-     "title": "CLUB KID",
-     "url": "https://www.ugc.fr/film_club_kid_18230.html",
-     "poster": "https://www.ugc.fr/dynamique/films/30/18230/fr/poster/large/13ce08b4b1cd5a6f30247161eea15143_16.jpg",
+     "film_id": "17495",
+     "title": "ASTERIX : LE ROYAUME DE NUBIE",
+     "url": "https://www.ugc.fr/film_asterix_le_royaume_de_nubie_17495.html",
+     "poster": "https://www.ugc.fr/dynamique/films/95/17495/fr/poster/large/5d822abd6caebdff0b065a16e93b7f76_27.jpg",
+     "status": "🟠",
+     "reason": "Absent de la programmation de la semaine suivante.",
+     "sessions_prev": 25,
+     "last": "2026-12-15 20:15",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
+    },
+    {
+     "film_id": "17600",
+     "title": "BILLIE, À LA CROISÉE DES MONDES",
+     "url": "https://www.ugc.fr/film_billie_a_la_croisee_des_mondes_17600.html",
+     "poster": "https://www.ugc.fr/dynamique/films/00/17600/fr/poster/large/e1e26762a29dabe9fec6d1bf189bb4fa_24.jpg",
+     "status": "🟠",
+     "reason": "Absent de la programmation de la semaine suivante.",
+     "sessions_prev": 20,
+     "last": "2026-12-15 18:15",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
+    },
+    {
+     "film_id": "17929",
+     "title": "CAMEMBERT",
+     "url": "https://www.ugc.fr/film_camembert_17929.html",
+     "poster": "https://www.ugc.fr/dynamique/films/29/17929/fr/poster/large/de019123ff2a620ecfc2c45bc743ab01_17.jpg",
      "status": "🟠",
      "reason": "Absent de la programmation de la semaine suivante.",
      "sessions_prev": 6,
-     "last": "2026-12-01 18:00",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
+     "last": "2026-12-15 13:30",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
     },
     {
-     "film_id": "17968",
-     "title": "IL FAUT BRULER MAMAN",
-     "url": "https://www.ugc.fr/film_il_faut_bruler_maman_17968.html",
-     "poster": "https://www.ugc.fr/dynamique/films/68/17968/fr/poster/large/b722617d1263956a4b556c739a49afc3_4.jpg",
+     "film_id": "18560",
+     "title": "CHANGER L'EAU DES FLEURS",
+     "url": "https://www.ugc.fr/film_changer_l_eau_des_fleurs_18560.html",
+     "poster": "https://www.ugc.fr/dynamique/films/60/18560/fr/poster/large/0332a2d334cbea8daf1ef07ddbe68a6f_11.jpg",
+     "status": "🟠",
+     "reason": "Absent de la programmation de la semaine suivante.",
+     "sessions_prev": 22,
+     "last": "2026-12-15 20:00",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
+    },
+    {
+     "film_id": "17601",
+     "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
+     "url": "https://www.ugc.fr/film_hunger_games_lever_de_soleil_sur_la_moisson_17601.html",
+     "poster": "https://www.ugc.fr/dynamique/films/01/17601/fr/poster/large/f124e39fa139536fceb9005cab53fc04_26.jpg",
      "status": "🟠",
      "reason": "Absent de la programmation de la semaine suivante.",
      "sessions_prev": 11,
-     "last": "2026-12-01 18:15",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
+     "last": "2026-12-15 16:30",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
     },
     {
-     "film_id": "18361",
-     "title": "MOULIN",
-     "url": "https://www.ugc.fr/film_moulin_18361.html",
-     "poster": "https://www.ugc.fr/dynamique/films/61/18361/fr/poster/large/0f7fb216155bf7bcf7bb69d9e2f65310_16.jpg",
+     "film_id": "18381",
+     "title": "JUPITER",
+     "url": "https://www.ugc.fr/film_jupiter_18381.html",
+     "poster": "https://www.ugc.fr/dynamique/films/81/18381/fr/poster/large/2fabb861ff01b7c43b24c0cdafb0931a_10.jpg",
      "status": "🟠",
      "reason": "Absent de la programmation de la semaine suivante.",
      "sessions_prev": 7,
-     "last": "2026-12-01 13:45",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
+     "last": "2026-12-15 20:35",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
     },
     {
-     "film_id": "17801",
-     "title": "SCROOGE",
-     "url": "https://www.ugc.fr/film_scrooge_17801.html",
-     "poster": "https://www.ugc.fr/dynamique/films/01/17801/fr/poster/large/ee1d9a9f275b9d7332cf8dff0c5dfd27_11.jpg",
+     "film_id": "17502",
+     "title": "MON BEAU-PERE, MA BELLE-FILLE ET MOI",
+     "url": "https://www.ugc.fr/film_mon_beau_pere_ma_belle_fille_et_moi_17502.html",
+     "poster": "https://www.ugc.fr/dynamique/films/02/17502/fr/poster/large/e7b2d3047feb71205387d7e2b34d02a2_16.jpg",
      "status": "🟠",
      "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 9,
-     "last": "2026-12-01 17:15",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
+     "sessions_prev": 4,
+     "last": "2026-12-15 13:40",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
     },
     {
-     "film_id": "18024",
-     "title": "WILD HORSE NINE",
-     "url": "https://www.ugc.fr/film_wild_horse_nine_18024.html",
-     "poster": "https://www.ugc.fr/dynamique/films/24/18024/fr/poster/large/192c21b88207a32bb9c1a043c51f053b_28.jpg",
+     "film_id": "18365",
+     "title": "PAPER TIGER",
+     "url": "https://www.ugc.fr/film_paper_tiger_18365.html",
+     "poster": "https://www.ugc.fr/dynamique/films/65/18365/fr/poster/large/1b6dc1a4bbc7a3ae72b48a29cff63b90_11.jpg",
      "status": "🟠",
      "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 6,
-     "last": "2026-12-01 20:00",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
+     "sessions_prev": 20,
+     "last": "2026-12-15 20:20",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
     },
     {
-     "film_id": "16870",
-     "title": "IL FAUT SAUVER NOEL",
-     "url": "https://www.ugc.fr/film_il_faut_sauver_noel_16870.html",
-     "poster": "https://www.ugc.fr/dynamique/films/70/16870/fr/poster/large/1a2042353c206fca9cbbf764f0966b08_378.jpg",
+     "film_id": "18143",
+     "title": "UN BON PETIT SOLDAT",
+     "url": "https://www.ugc.fr/film_un_bon_petit_soldat_18143.html",
+     "poster": "https://www.ugc.fr/dynamique/films/43/18143/fr/poster/large/e848a27240bab4b74850de107f5fd010_12.jpg",
+     "status": "🟠",
+     "reason": "Absent de la programmation de la semaine suivante.",
+     "sessions_prev": 8,
+     "last": "2026-12-15 15:30",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
+    },
+    {
+     "film_id": "18711",
+     "title": "A LA POURSUITE DE L AFFREUNARD",
+     "url": "https://www.ugc.fr/film_a_la_poursuite_de_l_affreunard_18711.html",
+     "poster": "https://www.ugc.fr/dynamique/films/11/18711/fr/poster/large/354bc7d7ff4fe73b99cf45ba32ac48a7_0.jpg",
      "status": "⚪",
      "reason": "Séance unique la semaine passée : événement probable.",
      "sessions_prev": 1,
-     "last": "2026-11-29 11:00",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
+     "last": "2026-12-13 11:00",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
     },
     {
-     "film_id": "1663",
-     "title": "LE TOMBEAU DES LUCIOLES",
-     "url": "https://www.ugc.fr/film_le_tombeau_des_lucioles_1663.html",
-     "poster": "https://www.ugc.fr/dynamique/films/63/1663/fr/poster/large/4ce5eb41dee26f90d52da68353d7d38b_17.jpg",
+     "film_id": "6586",
+     "title": "CASINO ROYALE",
+     "url": "https://www.ugc.fr/film_casino_royale_6586.html",
+     "poster": "https://www.ugc.fr/dynamique/films/86/6586/fr/poster/large/21653a8be4a3eac32ec40cd03bab99b8_138.jpg",
      "status": "⚪",
      "reason": "Séance unique la semaine passée : événement probable.",
      "sessions_prev": 1,
-     "last": "2026-11-27 20:00",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
+     "last": "2026-12-10 20:00",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
+    },
+    {
+     "film_id": "11373",
+     "title": "LA LA LAND",
+     "url": "https://www.ugc.fr/film_la_la_land_11373.html",
+     "poster": "https://www.ugc.fr/dynamique/films/73/11373/fr/poster/large/169386_1357.jpg",
+     "status": "⚪",
+     "reason": "Séance unique la semaine passée : événement probable.",
+     "sessions_prev": 1,
+     "last": "2026-12-13 17:30",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
     },
     {
      "film_id": "1828",
@@ -201,6 +282,18 @@
      "detected": "2026-12-08T08:06+01:00"
     },
     {
+     "film_id": "4591",
+     "title": "METROPOLIS",
+     "url": "https://www.ugc.fr/film_metropolis_4591.html",
+     "poster": "https://www.ugc.fr/dynamique/films/91/4591/fr/poster/large/72c61c79514ba283ac913d92d5f80d58_4326.jpg",
+     "status": "⚪",
+     "reason": "Séance unique la semaine passée : événement probable.",
+     "sessions_prev": 1,
+     "last": "2026-12-11 20:00",
+     "leaves": "2026-12-16",
+     "detected": "2026-12-09T21:56+01:00"
+    },
+    {
      "film_id": "14222",
      "title": "MYRTILLE ET LA LETTRE AU PERE NOEL",
      "url": "https://www.ugc.fr/film_myrtille_et_la_lettre_au_pere_noel_14222.html",
@@ -211,30 +304,6 @@
      "last": "2026-12-06 11:00",
      "leaves": "2026-12-09",
      "detected": "2026-12-08T08:06+01:00"
-    },
-    {
-     "film_id": "18604",
-     "title": "MYSTERIOUS SKIN",
-     "url": "https://www.ugc.fr/film_mysterious_skin_18604.html",
-     "poster": "https://www.ugc.fr/dynamique/films/04/18604/fr/poster/large/5461365bb260b6a43d115dc0fde2250e_1.jpg",
-     "status": "⚪",
-     "reason": "Séance unique la semaine passée : événement probable.",
-     "sessions_prev": 1,
-     "last": "2026-11-26 20:15",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
-    },
-    {
-     "film_id": "14213",
-     "title": "ROCKY",
-     "url": "https://www.ugc.fr/film_rocky_14213.html",
-     "poster": "https://www.ugc.fr/dynamique/films/13/14213/fr/poster/large/0c234267401d128600aae7acfbddbada_15.jpg",
-     "status": "⚪",
-     "reason": "Séance unique la semaine passée : événement probable.",
-     "sessions_prev": 1,
-     "last": "2026-11-29 17:30",
-     "leaves": "2026-12-02",
-     "detected": "2026-11-25T03:26+01:00"
     },
     {
      "film_id": "10865",
@@ -249,7 +318,7 @@
      "detected": "2026-12-08T08:06+01:00"
     }
    ],
-   "last_ok": "2026-12-08T22:21+01:00"
+   "last_ok": "2026-12-09T21:56+01:00"
   }
  ]
 }
