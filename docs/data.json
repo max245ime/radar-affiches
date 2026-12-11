@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:52+01:00",
+ "updated": "2026-12-12T00:28+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -119,7 +119,7 @@
      "film_id": "17507",
      "title": "DUNE : TROISIÈME PARTIE",
      "sessions": 1,
-     "poster": "https://www.ugc.fr/dynamique/films/07/17507/fr/poster/large/2129fe829e43bdd836a3219ee3636b3c_27.jpg",
+     "poster": "https://www.ugc.fr/dynamique/films/07/17507/fr/poster/large/2129fe829e43bdd836a3219ee3636b3c_28.jpg",
      "url": "https://www.ugc.fr/film_dune_troisieme_partie_17507.html"
     }
    ],
@@ -318,7 +318,7 @@
      "detected": "2026-12-08T08:06+01:00"
     }
    ],
-   "last_ok": "2026-12-11T06:52+01:00"
+   "last_ok": "2026-12-12T00:28+01:00"
   }
  ]
 }
