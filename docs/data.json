@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:33+01:00",
+ "updated": "2026-12-15T02:39+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -19,7 +19,7 @@
     "day": "mardi",
     "start": "14:00",
     "end": "16:00",
-    "is_today": false
+    "is_today": true
    },
    "week_start": "2026-12-09",
    "next_week_published": true,
@@ -126,30 +126,6 @@
    "films_total": 79,
    "detections": [
     {
-     "film_id": "17495",
-     "title": "ASTERIX : LE ROYAUME DE NUBIE",
-     "url": "https://www.ugc.fr/film_asterix_le_royaume_de_nubie_17495.html",
-     "poster": "https://www.ugc.fr/dynamique/films/95/17495/fr/poster/large/5d822abd6caebdff0b065a16e93b7f76_27.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 25,
-     "last": "2026-12-15 20:15",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
-     "film_id": "17600",
-     "title": "BILLIE, À LA CROISÉE DES MONDES",
-     "url": "https://www.ugc.fr/film_billie_a_la_croisee_des_mondes_17600.html",
-     "poster": "https://www.ugc.fr/dynamique/films/00/17600/fr/poster/large/e1e26762a29dabe9fec6d1bf189bb4fa_24.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 20,
-     "last": "2026-12-15 18:15",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
      "film_id": "17929",
      "title": "CAMEMBERT",
      "url": "https://www.ugc.fr/film_camembert_17929.html",
@@ -162,42 +138,6 @@
      "detected": "2026-12-09T21:56+01:00"
     },
     {
-     "film_id": "18560",
-     "title": "CHANGER L'EAU DES FLEURS",
-     "url": "https://www.ugc.fr/film_changer_l_eau_des_fleurs_18560.html",
-     "poster": "https://www.ugc.fr/dynamique/films/60/18560/fr/poster/large/0332a2d334cbea8daf1ef07ddbe68a6f_11.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 22,
-     "last": "2026-12-15 20:00",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
-     "film_id": "17601",
-     "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
-     "url": "https://www.ugc.fr/film_hunger_games_lever_de_soleil_sur_la_moisson_17601.html",
-     "poster": "https://www.ugc.fr/dynamique/films/01/17601/fr/poster/large/f124e39fa139536fceb9005cab53fc04_26.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 11,
-     "last": "2026-12-15 16:30",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
-     "film_id": "18381",
-     "title": "JUPITER",
-     "url": "https://www.ugc.fr/film_jupiter_18381.html",
-     "poster": "https://www.ugc.fr/dynamique/films/81/18381/fr/poster/large/2fabb861ff01b7c43b24c0cdafb0931a_10.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 7,
-     "last": "2026-12-15 20:35",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
      "film_id": "17502",
      "title": "MON BEAU-PERE, MA BELLE-FILLE ET MOI",
      "url": "https://www.ugc.fr/film_mon_beau_pere_ma_belle_fille_et_moi_17502.html",
@@ -206,18 +146,6 @@
      "reason": "Absent de la programmation de la semaine suivante.",
      "sessions_prev": 4,
      "last": "2026-12-15 13:40",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
-     "film_id": "18365",
-     "title": "PAPER TIGER",
-     "url": "https://www.ugc.fr/film_paper_tiger_18365.html",
-     "poster": "https://www.ugc.fr/dynamique/films/65/18365/fr/poster/large/1b6dc1a4bbc7a3ae72b48a29cff63b90_11.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 20,
-     "last": "2026-12-15 20:20",
      "leaves": "2026-12-16",
      "detected": "2026-12-09T21:56+01:00"
     },
@@ -318,7 +246,7 @@
      "detected": "2026-12-08T08:06+01:00"
     }
    ],
-   "last_ok": "2026-12-13T22:33+01:00"
+   "last_ok": "2026-12-15T02:39+01:00"
   }
  ]
 }
