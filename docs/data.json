@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:01+01:00",
+ "updated": "2026-12-17T20:44+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -95,7 +95,7 @@
      "url": "https://www.ugc.fr/film_le_merveilleux_hiver_de_tom_le_chat_18239.html"
     }
    ],
-   "films_total": 87,
+   "films_total": 93,
    "detections": [
     {
      "film_id": "17929",
@@ -182,7 +182,7 @@
      "detected": "2026-12-09T21:56+01:00"
     }
    ],
-   "last_ok": "2026-12-17T14:01+01:00"
+   "last_ok": "2026-12-17T20:44+01:00"
   }
  ]
 }
