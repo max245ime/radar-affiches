@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:51+01:00",
+ "updated": "2026-12-23T02:23+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -15,22 +15,15 @@
    ],
    "pickup_text": "mardi 14h–16h",
    "next_pickup": {
-    "date": "2026-12-22",
+    "date": "2026-12-29",
     "day": "mardi",
     "start": "14:00",
     "end": "16:00",
-    "is_today": true
+    "is_today": false
    },
-   "week_start": "2026-12-16",
-   "next_week_published": true,
+   "week_start": "2026-12-23",
+   "next_week_published": false,
    "films_now": [
-    {
-     "film_id": "17495",
-     "title": "ASTERIX : LE ROYAUME DE NUBIE",
-     "sessions": 28,
-     "poster": "https://www.ugc.fr/dynamique/films/95/17495/fr/poster/large/5d822abd6caebdff0b065a16e93b7f76_27.jpg",
-     "url": "https://www.ugc.fr/film_asterix_le_royaume_de_nubie_17495.html"
-    },
     {
      "film_id": "17507",
      "title": "DUNE : TROISIÈME PARTIE",
@@ -46,69 +39,50 @@
      "url": "https://www.ugc.fr/film_avengers_doomsday_17506.html"
     },
     {
+     "film_id": "17504",
+     "title": "JUMANJI : BIENVENUE DANS NOTRE MONDE",
+     "sessions": 22,
+     "poster": "https://www.ugc.fr/dynamique/films/04/17504/fr/poster/large/228f67224e6ed8c4b53925421847d4e0_25.jpg",
+     "url": "https://www.ugc.fr/film_jumanji_bienvenue_dans_notre_monde_17504.html"
+    },
+    {
+     "film_id": "17495",
+     "title": "ASTERIX : LE ROYAUME DE NUBIE",
+     "sessions": 21,
+     "poster": "https://www.ugc.fr/dynamique/films/95/17495/fr/poster/large/5d822abd6caebdff0b065a16e93b7f76_27.jpg",
+     "url": "https://www.ugc.fr/film_asterix_le_royaume_de_nubie_17495.html"
+    },
+    {
      "film_id": "18560",
      "title": "CHANGER L'EAU DES FLEURS",
-     "sessions": 22,
+     "sessions": 20,
      "poster": "https://www.ugc.fr/dynamique/films/60/18560/fr/poster/large/0332a2d334cbea8daf1ef07ddbe68a6f_11.jpg",
      "url": "https://www.ugc.fr/film_changer_l_eau_des_fleurs_18560.html"
     },
     {
+     "film_id": "18262",
+     "title": "WILDWOOD : LA PROPHETIE DE LA FORET",
+     "sessions": 7,
+     "poster": "https://www.ugc.fr/dynamique/films/62/18262/fr/poster/large/26749337cd4b0bd93e25962079780a8f_21.jpg",
+     "url": "https://www.ugc.fr/film_wildwood_la_prophetie_de_la_foret_18262.html"
+    },
+    {
      "film_id": "17600",
      "title": "BILLIE, À LA CROISÉE DES MONDES",
-     "sessions": 10,
+     "sessions": 7,
      "poster": "https://www.ugc.fr/dynamique/films/00/17600/fr/poster/large/e1e26762a29dabe9fec6d1bf189bb4fa_24.jpg",
      "url": "https://www.ugc.fr/film_billie_a_la_croisee_des_mondes_17600.html"
     },
     {
-     "film_id": "17601",
-     "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
-     "sessions": 7,
-     "poster": "https://www.ugc.fr/dynamique/films/01/17601/fr/poster/large/f124e39fa139536fceb9005cab53fc04_26.jpg",
-     "url": "https://www.ugc.fr/film_hunger_games_lever_de_soleil_sur_la_moisson_17601.html"
-    },
-    {
-     "film_id": "18381",
-     "title": "JUPITER",
-     "sessions": 2,
-     "poster": "https://www.ugc.fr/dynamique/films/81/18381/fr/poster/large/2fabb861ff01b7c43b24c0cdafb0931a_10.jpg",
-     "url": "https://www.ugc.fr/film_jupiter_18381.html"
-    },
-    {
-     "film_id": "18365",
-     "title": "PAPER TIGER",
-     "sessions": 2,
-     "poster": "https://www.ugc.fr/dynamique/films/65/18365/fr/poster/large/1b6dc1a4bbc7a3ae72b48a29cff63b90_11.jpg",
-     "url": "https://www.ugc.fr/film_paper_tiger_18365.html"
-    },
-    {
-     "film_id": "1579",
-     "title": "LE PERE NOEL EST UNE ORDURE",
+     "film_id": "18430",
+     "title": "CHIEN BLEU ET AUTRES BELLES HISTOIRES",
      "sessions": 1,
-     "poster": "https://www.ugc.fr/dynamique/films/79/1579/fr/poster/large/c5848ee8609edda26154f4a94a988121_2.jpg",
-     "url": "https://www.ugc.fr/film_le_pere_noel_est_une_ordure_1579.html"
-    },
-    {
-     "film_id": "18239",
-     "title": "LE MERVEILLEUX HIVER DE TOM LE CHAT",
-     "sessions": 1,
-     "poster": "https://www.ugc.fr/dynamique/films/39/18239/fr/poster/large/6bd2b136aed81bd08e3175d2dd0d5bf5_10.jpg",
-     "url": "https://www.ugc.fr/film_le_merveilleux_hiver_de_tom_le_chat_18239.html"
+     "poster": "https://www.ugc.fr/dynamique/films/30/18430/fr/poster/large/99a165c46cfdf1a5e80547d7317e854c_3.jpg",
+     "url": "https://www.ugc.fr/film_chien_bleu_et_autres_belles_histoires_18430.html"
     }
    ],
    "films_total": 96,
    "detections": [
-    {
-     "film_id": "17929",
-     "title": "CAMEMBERT",
-     "url": "https://www.ugc.fr/film_camembert_17929.html",
-     "poster": "https://www.ugc.fr/dynamique/films/29/17929/fr/poster/large/de019123ff2a620ecfc2c45bc743ab01_17.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 6,
-     "last": "2026-12-15 13:30",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
     {
      "film_id": "17601",
      "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
@@ -134,18 +108,6 @@
      "detected": "2026-12-22T01:34+01:00"
     },
     {
-     "film_id": "17502",
-     "title": "MON BEAU-PERE, MA BELLE-FILLE ET MOI",
-     "url": "https://www.ugc.fr/film_mon_beau_pere_ma_belle_fille_et_moi_17502.html",
-     "poster": "https://www.ugc.fr/dynamique/films/02/17502/fr/poster/large/e7b2d3047feb71205387d7e2b34d02a2_16.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 4,
-     "last": "2026-12-15 13:40",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
      "film_id": "18365",
      "title": "PAPER TIGER",
      "url": "https://www.ugc.fr/film_paper_tiger_18365.html",
@@ -156,54 +118,6 @@
      "last": "2026-12-18 13:20",
      "leaves": "2026-12-23",
      "detected": "2026-12-22T01:34+01:00"
-    },
-    {
-     "film_id": "18143",
-     "title": "UN BON PETIT SOLDAT",
-     "url": "https://www.ugc.fr/film_un_bon_petit_soldat_18143.html",
-     "poster": "https://www.ugc.fr/dynamique/films/43/18143/fr/poster/large/e848a27240bab4b74850de107f5fd010_12.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 8,
-     "last": "2026-12-15 15:30",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
-     "film_id": "18711",
-     "title": "A LA POURSUITE DE L AFFREUNARD",
-     "url": "https://www.ugc.fr/film_a_la_poursuite_de_l_affreunard_18711.html",
-     "poster": "https://www.ugc.fr/dynamique/films/11/18711/fr/poster/large/354bc7d7ff4fe73b99cf45ba32ac48a7_0.jpg",
-     "status": "⚪",
-     "reason": "Séance unique la semaine passée : événement probable.",
-     "sessions_prev": 1,
-     "last": "2026-12-13 11:00",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
-     "film_id": "6586",
-     "title": "CASINO ROYALE",
-     "url": "https://www.ugc.fr/film_casino_royale_6586.html",
-     "poster": "https://www.ugc.fr/dynamique/films/86/6586/fr/poster/large/21653a8be4a3eac32ec40cd03bab99b8_138.jpg",
-     "status": "⚪",
-     "reason": "Séance unique la semaine passée : événement probable.",
-     "sessions_prev": 1,
-     "last": "2026-12-10 20:00",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
-    },
-    {
-     "film_id": "11373",
-     "title": "LA LA LAND",
-     "url": "https://www.ugc.fr/film_la_la_land_11373.html",
-     "poster": "https://www.ugc.fr/dynamique/films/73/11373/fr/poster/large/169386_1357.jpg",
-     "status": "⚪",
-     "reason": "Séance unique la semaine passée : événement probable.",
-     "sessions_prev": 1,
-     "last": "2026-12-13 17:30",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
     },
     {
      "film_id": "18239",
@@ -228,21 +142,9 @@
      "last": "2026-12-17 20:30",
      "leaves": "2026-12-23",
      "detected": "2026-12-22T01:34+01:00"
-    },
-    {
-     "film_id": "4591",
-     "title": "METROPOLIS",
-     "url": "https://www.ugc.fr/film_metropolis_4591.html",
-     "poster": "https://www.ugc.fr/dynamique/films/91/4591/fr/poster/large/72c61c79514ba283ac913d92d5f80d58_4326.jpg",
-     "status": "⚪",
-     "reason": "Séance unique la semaine passée : événement probable.",
-     "sessions_prev": 1,
-     "last": "2026-12-11 20:00",
-     "leaves": "2026-12-16",
-     "detected": "2026-12-09T21:56+01:00"
     }
    ],
-   "last_ok": "2026-12-22T21:51+01:00"
+   "last_ok": "2026-12-23T02:23+01:00"
   }
  ]
 }
