@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:47+01:00",
+ "updated": "2026-12-23T21:40+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -81,7 +81,7 @@
      "url": "https://www.ugc.fr/film_chien_bleu_et_autres_belles_histoires_18430.html"
     }
    ],
-   "films_total": 96,
+   "films_total": 97,
    "detections": [
     {
      "film_id": "17601",
@@ -144,7 +144,7 @@
      "detected": "2026-12-22T01:34+01:00"
     }
    ],
-   "last_ok": "2026-12-23T14:47+01:00"
+   "last_ok": "2026-12-23T21:40+01:00"
   }
  ]
 }
