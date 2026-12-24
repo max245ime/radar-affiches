@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:27+01:00",
+ "updated": "2026-12-24T14:51+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -42,7 +42,7 @@
      "film_id": "17504",
      "title": "JUMANJI : BIENVENUE DANS NOTRE MONDE",
      "sessions": 22,
-     "poster": "https://www.ugc.fr/dynamique/films/04/17504/fr/poster/large/228f67224e6ed8c4b53925421847d4e0_25.jpg",
+     "poster": "https://www.ugc.fr/dynamique/films/04/17504/fr/poster/large/228f67224e6ed8c4b53925421847d4e0_27.jpg",
      "url": "https://www.ugc.fr/film_jumanji_bienvenue_dans_notre_monde_17504.html"
     },
     {
@@ -144,7 +144,7 @@
      "detected": "2026-12-22T01:34+01:00"
     }
    ],
-   "last_ok": "2026-12-24T02:27+01:00"
+   "last_ok": "2026-12-24T14:51+01:00"
   }
  ]
 }
