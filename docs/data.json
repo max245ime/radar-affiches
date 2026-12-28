@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:04+01:00",
+ "updated": "2026-12-28T17:37+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -22,7 +22,7 @@
     "is_today": false
    },
    "week_start": "2026-12-23",
-   "next_week_published": false,
+   "next_week_published": true,
    "films_now": [
     {
      "film_id": "17507",
@@ -81,7 +81,7 @@
      "url": "https://www.ugc.fr/film_chien_bleu_et_autres_belles_histoires_18430.html"
     }
    ],
-   "films_total": 98,
+   "films_total": 99,
    "detections": [
     {
      "film_id": "17601",
@@ -120,6 +120,18 @@
      "detected": "2026-12-22T01:34+01:00"
     },
     {
+     "film_id": "18430",
+     "title": "CHIEN BLEU ET AUTRES BELLES HISTOIRES",
+     "url": "https://www.ugc.fr/film_chien_bleu_et_autres_belles_histoires_18430.html",
+     "poster": "https://www.ugc.fr/dynamique/films/30/18430/fr/poster/large/99a165c46cfdf1a5e80547d7317e854c_3.jpg",
+     "status": "⚪",
+     "reason": "Séance unique la semaine passée : événement probable.",
+     "sessions_prev": 1,
+     "last": "2026-12-27 11:00",
+     "leaves": "2026-12-30",
+     "detected": "2026-12-28T17:37+01:00"
+    },
+    {
      "film_id": "18239",
      "title": "LE MERVEILLEUX HIVER DE TOM LE CHAT",
      "url": "https://www.ugc.fr/film_le_merveilleux_hiver_de_tom_le_chat_18239.html",
@@ -144,7 +156,7 @@
      "detected": "2026-12-22T01:34+01:00"
     }
    ],
-   "last_ok": "2026-12-28T02:04+01:00"
+   "last_ok": "2026-12-28T17:37+01:00"
   }
  ]
 }
