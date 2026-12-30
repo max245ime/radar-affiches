@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T22:49+01:00",
+ "updated": "2026-12-30T15:17+01:00",
  "status": "ok",
  "errors": [],
  "cinemas": [
@@ -15,14 +15,14 @@
    ],
    "pickup_text": "mardi 14h–16h",
    "next_pickup": {
-    "date": "2026-12-29",
+    "date": "2027-01-05",
     "day": "mardi",
     "start": "14:00",
     "end": "16:00",
-    "is_today": true
+    "is_today": false
    },
-   "week_start": "2026-12-23",
-   "next_week_published": true,
+   "week_start": "2026-12-30",
+   "next_week_published": false,
    "films_now": [
     {
      "film_id": "17507",
@@ -39,86 +39,64 @@
      "url": "https://www.ugc.fr/film_avengers_doomsday_17506.html"
     },
     {
+     "film_id": "17833",
+     "title": "AVIS DE TEMPETE",
+     "sessions": 22,
+     "poster": "https://www.ugc.fr/dynamique/films/33/17833/fr/poster/large/ea82a83d6de64982d08541efb4ae1ca5_9.jpg",
+     "url": "https://www.ugc.fr/film_avis_de_tempete_17833.html"
+    },
+    {
      "film_id": "17504",
      "title": "JUMANJI : BIENVENUE DANS NOTRE MONDE",
-     "sessions": 22,
+     "sessions": 21,
      "poster": "https://www.ugc.fr/dynamique/films/04/17504/fr/poster/large/228f67224e6ed8c4b53925421847d4e0_27.jpg",
      "url": "https://www.ugc.fr/film_jumanji_bienvenue_dans_notre_monde_17504.html"
     },
     {
      "film_id": "17495",
      "title": "ASTERIX : LE ROYAUME DE NUBIE",
-     "sessions": 21,
+     "sessions": 14,
      "poster": "https://www.ugc.fr/dynamique/films/95/17495/fr/poster/large/5d822abd6caebdff0b065a16e93b7f76_27.jpg",
      "url": "https://www.ugc.fr/film_asterix_le_royaume_de_nubie_17495.html"
     },
     {
      "film_id": "18560",
      "title": "CHANGER L'EAU DES FLEURS",
-     "sessions": 20,
+     "sessions": 13,
      "poster": "https://www.ugc.fr/dynamique/films/60/18560/fr/poster/large/0332a2d334cbea8daf1ef07ddbe68a6f_11.jpg",
      "url": "https://www.ugc.fr/film_changer_l_eau_des_fleurs_18560.html"
     },
     {
-     "film_id": "18262",
-     "title": "WILDWOOD : LA PROPHETIE DE LA FORET",
-     "sessions": 7,
-     "poster": "https://www.ugc.fr/dynamique/films/62/18262/fr/poster/large/26749337cd4b0bd93e25962079780a8f_21.jpg",
-     "url": "https://www.ugc.fr/film_wildwood_la_prophetie_de_la_foret_18262.html"
-    },
-    {
      "film_id": "17600",
      "title": "BILLIE, À LA CROISÉE DES MONDES",
-     "sessions": 7,
+     "sessions": 5,
      "poster": "https://www.ugc.fr/dynamique/films/00/17600/fr/poster/large/e1e26762a29dabe9fec6d1bf189bb4fa_24.jpg",
      "url": "https://www.ugc.fr/film_billie_a_la_croisee_des_mondes_17600.html"
     },
     {
-     "film_id": "18430",
-     "title": "CHIEN BLEU ET AUTRES BELLES HISTOIRES",
+     "film_id": "18262",
+     "title": "WILDWOOD : LA PROPHETIE DE LA FORET",
+     "sessions": 2,
+     "poster": "https://www.ugc.fr/dynamique/films/62/18262/fr/poster/large/26749337cd4b0bd93e25962079780a8f_21.jpg",
+     "url": "https://www.ugc.fr/film_wildwood_la_prophetie_de_la_foret_18262.html"
+    },
+    {
+     "film_id": "18605",
+     "title": "LE NOEL D'ERNEST ET CELESTINE",
      "sessions": 1,
-     "poster": "https://www.ugc.fr/dynamique/films/30/18430/fr/poster/large/99a165c46cfdf1a5e80547d7317e854c_3.jpg",
-     "url": "https://www.ugc.fr/film_chien_bleu_et_autres_belles_histoires_18430.html"
+     "poster": "https://www.ugc.fr/dynamique/films/05/18605/fr/poster/large/bb1e2999f5a2305fa567bb78eb90bfdc_7.jpg",
+     "url": "https://www.ugc.fr/film_le_noel_d_ernest_et_celestine_18605.html"
+    },
+    {
+     "film_id": "7653",
+     "title": "GRAN TORINO",
+     "sessions": 1,
+     "poster": "https://www.ugc.fr/dynamique/films/53/7653/fr/poster/large/19057560_14.jpg",
+     "url": "https://www.ugc.fr/film_gran_torino_7653.html"
     }
    ],
-   "films_total": 99,
+   "films_total": 100,
    "detections": [
-    {
-     "film_id": "17601",
-     "title": "HUNGER GAMES : LEVER DE SOLEIL SUR LA MOISSON",
-     "url": "https://www.ugc.fr/film_hunger_games_lever_de_soleil_sur_la_moisson_17601.html",
-     "poster": "https://www.ugc.fr/dynamique/films/01/17601/fr/poster/large/f124e39fa139536fceb9005cab53fc04_26.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 7,
-     "last": "2026-12-22 19:45",
-     "leaves": "2026-12-23",
-     "detected": "2026-12-22T01:34+01:00"
-    },
-    {
-     "film_id": "18381",
-     "title": "JUPITER",
-     "url": "https://www.ugc.fr/film_jupiter_18381.html",
-     "poster": "https://www.ugc.fr/dynamique/films/81/18381/fr/poster/large/2fabb861ff01b7c43b24c0cdafb0931a_10.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 2,
-     "last": "2026-12-18 17:00",
-     "leaves": "2026-12-23",
-     "detected": "2026-12-22T01:34+01:00"
-    },
-    {
-     "film_id": "18365",
-     "title": "PAPER TIGER",
-     "url": "https://www.ugc.fr/film_paper_tiger_18365.html",
-     "poster": "https://www.ugc.fr/dynamique/films/65/18365/fr/poster/large/1b6dc1a4bbc7a3ae72b48a29cff63b90_11.jpg",
-     "status": "🟠",
-     "reason": "Absent de la programmation de la semaine suivante.",
-     "sessions_prev": 2,
-     "last": "2026-12-18 13:20",
-     "leaves": "2026-12-23",
-     "detected": "2026-12-22T01:34+01:00"
-    },
     {
      "film_id": "18430",
      "title": "CHIEN BLEU ET AUTRES BELLES HISTOIRES",
@@ -130,33 +108,9 @@
      "last": "2026-12-27 11:00",
      "leaves": "2026-12-30",
      "detected": "2026-12-28T17:37+01:00"
-    },
-    {
-     "film_id": "18239",
-     "title": "LE MERVEILLEUX HIVER DE TOM LE CHAT",
-     "url": "https://www.ugc.fr/film_le_merveilleux_hiver_de_tom_le_chat_18239.html",
-     "poster": "https://www.ugc.fr/dynamique/films/39/18239/fr/poster/large/6bd2b136aed81bd08e3175d2dd0d5bf5_10.jpg",
-     "status": "⚪",
-     "reason": "Séance unique la semaine passée : événement probable.",
-     "sessions_prev": 1,
-     "last": "2026-12-20 11:00",
-     "leaves": "2026-12-23",
-     "detected": "2026-12-22T01:34+01:00"
-    },
-    {
-     "film_id": "1579",
-     "title": "LE PERE NOEL EST UNE ORDURE",
-     "url": "https://www.ugc.fr/film_le_pere_noel_est_une_ordure_1579.html",
-     "poster": "https://www.ugc.fr/dynamique/films/79/1579/fr/poster/large/c5848ee8609edda26154f4a94a988121_2.jpg",
-     "status": "⚪",
-     "reason": "Séance unique la semaine passée : événement probable.",
-     "sessions_prev": 1,
-     "last": "2026-12-17 20:30",
-     "leaves": "2026-12-23",
-     "detected": "2026-12-22T01:34+01:00"
     }
    ],
-   "last_ok": "2026-12-29T22:49+01:00"
+   "last_ok": "2026-12-30T15:17+01:00"
   }
  ]
 }
